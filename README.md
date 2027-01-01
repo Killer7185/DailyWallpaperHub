@@ -43,6 +43,11 @@
 <table width="100%">
 <tr><th width="15%">日期</th><th width="42%">Bing 🔍</th><th width="42%">Unsplash 📷</th></tr>
 <tr>
+<td align="center"><b>2027-01-01</b></td>
+<td align="center" valign="top"><a href="docs/wallpapers/bing/2027-01/2027-01-01/image.jpg"><img src="docs/wallpapers/bing/2027-01/2027-01-01/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>群峰挺立，湖光映照</small></td>
+<td align="center" valign="top"><small>-</small></td>
+</tr>
+<tr>
 <td align="center"><b>2026-12-31</b></td>
 <td align="center" valign="top"><a href="docs/wallpapers/bing/2026-12/2026-12-31/image.jpg"><img src="docs/wallpapers/bing/2026-12/2026-12-31/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>新年小憩</small></td>
 <td align="center" valign="top"><small>-</small></td>
@@ -85,11 +90,6 @@
 <tr>
 <td align="center"><b>2026-12-23</b></td>
 <td align="center" valign="top"><a href="docs/wallpapers/bing/2026-12/2026-12-23/image.jpg"><img src="docs/wallpapers/bing/2026-12/2026-12-23/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>圣诞节前夜</small></td>
-<td align="center" valign="top"><small>-</small></td>
-</tr>
-<tr>
-<td align="center"><b>2026-12-22</b></td>
-<td align="center" valign="top"><a href="docs/wallpapers/bing/2026-12/2026-12-22/image.jpg"><img src="docs/wallpapers/bing/2026-12/2026-12-22/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>披上璀璨灯饰</small></td>
 <td align="center" valign="top"><small>-</small></td>
 </tr>
 </table>
